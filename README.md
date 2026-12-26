@@ -6,7 +6,7 @@ Independent open LLM research on local hardware.
 
 ## The Arc: Math → Scanner → Modular Intelligence
 
-1. **The Paper — [`reading-circuits-from-static-weights`](https://github.com/ROGUEWEIGHTS/reading-circuits-from-static-weights)**  
+1. **The Paper — [`reading-circuits-from-static-weights`](https://github.com/ROGUEWEIGHTS/reading-circuits-from-static-weights)** · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643571.svg)](https://doi.org/10.5281/zenodo.25643571)  
    Preprint, vector figures, and stdlib SHA-256 audit archive on head-wise 3D tensor geometry, gauge-invariant attention/MLP circuit discovery, zero-data KV/weight compression, and honest failure modes.
 2. **The Scanner — [`scry`](https://github.com/ROGUEWEIGHTS/scry)**  
    Zero-data 3D weight-geometry scanner (`scry` CLI & Python library, `138` pure-CPU tests) that inspects Hugging Face safetensors checkpoints before running a forward pass.
